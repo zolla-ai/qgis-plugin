@@ -1,0 +1,11 @@
+Zolla.ai - Scheda del terreno, plugin per QGIS
+Copyright (C) 2026 Zolla.ai
+
+This program is free software; you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation; either version 2 of the License, or (at your option) any later
+version. See <https://www.gnu.org/licenses/old-licenses/gpl-2.0.html>.
+
+The plugin only connects QGIS to the Zolla.ai service. The data shown belong
+to their sources (ISPRA, Agenzia delle Entrate, INGV, PVGIS - European
+Commission, OpenStreetMap contributors), cited next to each value.
