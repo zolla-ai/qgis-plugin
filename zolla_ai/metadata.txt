@@ -1,0 +1,18 @@
+[general]
+name=Zolla.ai - Scheda del terreno
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+description=Tocca un punto della mappa e leggi i dati ufficiali del terreno: frane, alluvioni, pendenza, corrente, sole e terremoti, con la fonte accanto a ogni dato.
+about=Zolla.ai mette insieme i dati ufficiali e pubblici su un terreno italiano (ISPRA IdroGEO, PAI, Agenzia delle Entrate, INGV, PVGIS della Commissione europea, OpenStreetMap). Con questo plugin tocchi un punto sulla mappa di QGIS e vedi subito la prima lettura: comune, frane e alluvioni sul terreno e vicine, pendenza, distanza dalla rete elettrica, potenziale solare e terremoti vicini. Da qui apri la scheda completa su Zolla.ai: particella e superficie, confinanti e prelazione agraria, vincoli paesaggistici, geologia e sismica, PDF e relazione in Word con il nome del tuo studio. Servizio di Zolla.ai (https://zolla.ai); i dati restano delle rispettive fonti, citate accanto a ogni valore. Funziona solo per punti in Italia. / Tap a point on the map and read the official data for any plot of land in Italy, with the source next to each figure.
+version=0.1.0
+author=Zolla.ai
+email=ciao@zolla.ai
+repository=https://github.com/zolla-ai/qgis-plugin
+tracker=https://zolla.ai/contatti?rif=qgis-plugin
+homepage=https://zolla.ai/?rif=qgis-home
+category=Web
+icon=icon.png
+experimental=True
+deprecated=False
+tags=catasto,particelle,terreni,frane,alluvioni,PAI,vincoli,sismica,fotovoltaico,italia,italy,land,parcel,cadastre
+changelog=0.1.0 Prima versione: prima lettura del terreno nel pannello Zolla.ai e collegamento alla scheda completa.
